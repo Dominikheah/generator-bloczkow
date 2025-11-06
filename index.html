@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Box Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <div class="bocik"><h1>Generator</h1></div>
+  </nav>
+
+  <section>
+    <div class="lewo">
+      <ul>
+        <li>Ilość <input type="number" id="ilosc" min="1" max="15"></li>
+        <li>Szerokość <input type="number" id="szerokosc" min="10" max="300"></li>
+        <li>Wysokość <input type="number" id="wysokosc" min="10" max="300"></li>
+        <li>Kolor <input type="color" id="color" value="#000000"></li>
+        <li>Odstęp <input type="number" id="odstep" min="5" max="100"></li>
+      </ul>
+
+      <div class="bol">
+        <button id="przycisk">generuj</button>
+      </div>
+    </div>
+
+    <div class="prawo">
+      <div id="blok" class="blok"></div>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
